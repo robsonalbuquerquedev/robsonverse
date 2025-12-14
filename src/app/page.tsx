@@ -12,19 +12,23 @@ import {
   Guitar,
   MessageCircle,
   Palette,
+  Music,
+  Wind,
 } from "lucide-react";
 import { useEffect } from "react";
 
 export default function Home() {
   const links = [
-    { nome: "Portfólio", icone: <Globe />, url: "https://robson-dev-portfolio.vercel.app/#/" },
+    { nome: "Portfólio", icone: <Globe />, url: "https://robson-next-portfolio.vercel.app/" },
     { nome: "Aprenda Violão Online", icone: <Guitar />, url: "https://aprenderviolaoonline.com.br/" },
+    { nome: "Cantos JSM", icone: <Music />, url: "https://cantosjsm.com.br/" },
+    { nome: "Windly", icone: <Wind />, url: "https://windly.com.br/" },
     { nome: "ArtevivaQ", icone: <Palette />, url: "https://artevivaq.vercel.app/" },
     { nome: "GitHub", icone: <Github />, url: "https://github.com/robsonalbuquerquedev" },
     { nome: "LinkedIn", icone: <Linkedin />, url: "https://www.linkedin.com/in/robson-monteiro-de-albuquerque-8b3853230/" },
     { nome: "Instagram", icone: <Instagram />, url: "https://www.instagram.com/robson.albuquerque_cm" },
     { nome: "Facebook", icone: <Facebook />, url: "https://www.facebook.com/robson.albuquerque098" },
-    { nome: "E-mail", icone: <Mail />, url: "mailto:robson.albuquerque.docs@gmail.com" },
+    // { nome: "E-mail", icone: <Mail />, url: "mailto:robson.albuquerque.docs@gmail.com" },
     { nome: "WhatsApp", icone: <MessageCircle />, url: "https://wa.me/5581971168633" },
   ];
 
@@ -117,7 +121,7 @@ export default function Home() {
             animate={{ opacity: 1 }}
             transition={{ delay: 0.8 }}
           >
-            Professor de Informática | Desenvolvedor | Apaixonado por tecnologia, educação e música 🎸
+            Análise e Desenvolvimento de Sistemas | Desenvolvedor | Apaixonado por tecnologia, inglês e música 🎸
           </motion.p>
         </motion.div>
 
